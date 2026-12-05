@@ -59,6 +59,7 @@
     padding:9px 16px;
   }
   .topbar span{opacity:.75;margin:0 6px;}
+  .topbar .br-m{display:none;}
 
   /* ── 머리글 ── */
   header.hero{
@@ -133,6 +134,8 @@
 
   .nb{white-space:nowrap;}
 
+  .pc-br{display:none;}
+
   /* ── 히어로 이미지 ── */
   .credit{
     font-size:13.5px;
@@ -170,11 +173,14 @@
     header.hero{padding:54px 0 0;}
     .hero-grid{
       display:grid;
-      grid-template-columns:1.06fr .94fr;
-      gap:44px;
+      grid-template-columns:1.15fr .85fr;
+      gap:46px;
       align-items:center;
+      max-width:1060px;
     }
-    h1{font-size:clamp(34px,3.2vw,43px);}
+    .hero-stats{max-width:1104px;margin:0 auto;}
+    .pc-br{display:inline;}
+    h1{font-size:clamp(32px,2.55vw,40px);}
     .hero p.lead{font-size:19px;margin-bottom:26px;}
     .hero-media{margin:0 0 44px;}
   }
@@ -518,6 +524,8 @@
   @media (max-width:520px){
     body{font-size:17.5px;line-height:1.8;}
     .topbar{font-size:13px;line-height:1.55;padding:10px 14px;}
+    .topbar .dot{display:none;}
+    .topbar .br-m{display:inline;}
     .hero p.lead{margin-bottom:24px;}
     .figure{margin-top:24px;}
     .figure figcaption{font-size:14px;}
@@ -562,14 +570,14 @@
 <body>
 
 <div class="topbar">
-  대한한의사협회 공식 캠페인 및 국제학술지 연구 기반 <span>·</span> 한의사 진료 안내용 공용 페이지
+  대한한의사협회 공식 캠페인 및 국제학술지 연구 기반 <span class="dot">·</span><br class="br-m">한의사 진료 안내용 공용 페이지
 </div>
 
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">한약과 간 건강 · 공용 안내</p>
-      <h1>‘한약 먹으면 간 나빠진다’는 말,<br>67만 명의 기록이 <em>뒤집었습니다</em></h1>
+      <h1>‘한약 먹으면 간 나빠진다’는 말,<br class="pc-br">67만 명의 기록이 <em>뒤집었습니다</em></h1>
       <p class="lead">9년 치 건강보험 기록 67만 2,411명을 뜯어보니, 한의사가 처방한 한약을 먹은 뒤 간손상 진단은 늘지 않았습니다. 오히려 눈여겨봐야 할 쪽은 양약이었습니다.</p>
       <p class="credit">건강보험심사평가원 청구 자료 2011~2019년 <span>·</span> Frontiers in Pharmacology (2025)</p>
     </div>
