@@ -464,6 +464,18 @@
     .card,.chart-card,.paper{padding:22px 18px;border-radius:16px;}
     th{width:38%;padding:13px 14px;font-size:15px;}
     td{padding:13px 14px;font-size:15.5px;}
+    /* 좁은 화면에서는 표를 위아래로 펼쳐 읽습니다 */
+    table,tbody,tr,th,td{display:block;width:auto;}
+    tr{padding:0 0 4px;border-bottom:1px solid #EEE7D8;}
+    tr:last-child{border-bottom:0;}
+    th{
+      background:transparent;
+      padding:15px 18px 2px;
+      font-size:14px;
+      letter-spacing:.02em;
+      color:var(--gold);
+    }
+    td{padding:2px 18px 15px;border-bottom:0;font-size:16.5px;}
     .hero-stats div{padding:16px 8px 18px;}
     .row-head{font-size:15.5px;}
     .barline,.axis{grid-template-columns:1fr 54px;gap:9px;}
@@ -500,7 +512,7 @@
   </div>
   <div class="hero-stats">
     <div>
-      <b>67만 2,411명</b>
+      <b>672,411명</b>
       <small>분석한 환자 수</small>
     </div>
     <div>
