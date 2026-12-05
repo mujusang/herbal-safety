@@ -352,11 +352,12 @@
   }
   .checklist li:last-child{border-bottom:0;}
   .checklist li::before{
-    content:"";
-    position:absolute;left:0;top:19px;
-    width:18px;height:18px;border-radius:5px;
-    border:2px solid var(--green-soft);
-    background:#fff;
+    content:"✓";
+    position:absolute;left:0;top:17px;
+    width:19px;height:19px;border-radius:6px;
+    background:var(--green-soft);
+    color:#fff;font-size:12px;font-weight:800;line-height:1;
+    display:flex;align-items:center;justify-content:center;
   }
   .checklist li small{display:block;color:var(--ink-soft);font-size:14.5px;margin-top:2px;}
 
@@ -660,7 +661,7 @@
 
   <!-- 6. 연구 개요 -->
   <section id="study">
-    <h2><span class="num">연구 개요</span>어떤 자료로 본 것인가</h2>
+    <h2><span class="num">연구 개요</span>무엇을 어떻게<br>확인했나</h2>
     <p>국제학술지에 실린 원 논문을 그대로 옮겨 적었습니다.</p>
 
     <div class="table-wrap">
@@ -686,10 +687,10 @@
           <tr>
             <th>주요 값</th>
             <td>외래 환자, 3~15일 기준<br>
-              한약 처방 0.99 (95% 신뢰구간 0.99~1.00)<br>
-              한의원 방문 1.01 (1.00~1.01)<br>
-              양방 병·의원 방문 1.55 (1.55~1.56)<br>
-              양약 처방 2.44 (2.43~2.44)</td>
+              한약 처방 <strong>0.99</strong> (95% 신뢰구간 0.99~1.00)<br>
+              한의원 방문 <strong>1.01</strong> (1.00~1.01)<br>
+              양방 병·의원 방문 <strong>1.55</strong> (1.55~1.56)<br>
+              양약 처방 <strong>2.44</strong> (2.43~2.44)</td>
           </tr>
           <tr>
             <th>기존 간 질환</th>
@@ -721,7 +722,7 @@
   <section id="sources">
     <h2><span class="num">출처</span>이 자료의 바탕</h2>
     <ul class="sources">
-      <li><b>대한한의사협회</b> — '한의사가 처방한 한약은 안전합니다' 대국민 캠페인과 포스터 4종(2025년 6월 30일 전국 배포). 이 페이지는 그 캠페인의 연구 결과를 환자분들이 읽기 쉽게 다시 정리한 것입니다.</li>
+      <li><b>대한한의사협회</b> — ‘한의사가 처방한 한약은 안전합니다’ 대국민 캠페인과 포스터 4종(2025년 6월 30일 전국 배포). 이 페이지는 그 캠페인의 연구 결과를 환자분들이 읽기 쉽게 다시 정리한 것입니다.</li>
       <li><b>포스터 안내</b> — <a href="https://m.site.naver.com/1IVrh" target="_blank" rel="noopener">대한한의사협회 카드뉴스 보기</a></li>
       <li><b>대한한의사협회 누리집</b> — <a href="https://www.akom.org/" target="_blank" rel="noopener">akom.org</a></li>
       <li><b>연구 원문</b> — Yang T, Ahn J, Won S, Lee S. Frontiers in Pharmacology, 2025. <a href="https://doi.org/10.3389/fphar.2025.1498124" target="_blank" rel="noopener">doi.org/10.3389/fphar.2025.1498124</a></li>
